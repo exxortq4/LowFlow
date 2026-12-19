@@ -1,0 +1,26 @@
+build/
+out/
+cmake-build-*/
+
+
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+# Visual Studio / VS Code
+.vs/
+*.sln
+*.vcxproj*
+*.user
+.vscode/
+
+# ImGui wind. pos.
+imgui.ini
